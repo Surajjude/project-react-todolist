@@ -1,0 +1,27 @@
+.todolist{
+    height:100vh;
+    background-color:beige;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:2rem;
+
+}
+form{
+    display: flex;
+
+    gap:2px;
+}
+
+section{
+
+    height:20rem;
+    width:13rem;
+    overflow-y: auto;
+
+}
+
+button[type="button"]{
+    border:transparent;
+}
